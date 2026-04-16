@@ -1,0 +1,12 @@
+# Ignore any accidentally included course files
+*.pdf
+*.pptx
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.swp
